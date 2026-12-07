@@ -28,3 +28,18 @@ This project is managed using GitHub for repository management, branching, commi
 ## Project Status
 
 Initial repository setup completed.
+## User Registration Module
+
+The User Registration module allows new customers to create an account in the Online Shopping Application by providing their personal details.
+
+### Features
+
+1. User Sign Up – New customers can create an account using their name, email address, and password.
+2. User Login – Registered customers can securely log in using their credentials.
+3. Email Validation – The system validates the user's email address during registration.
+4. Password Security – Passwords are protected to maintain user account security.
+5. Form Validation – The system checks required fields and displays error messages for invalid inputs.
+6. User Profile Management – Customers can view and update their profile information.
+
+### Module Objective
+The objective of this module is to provide a secure and user-friendly registration and authentication process for customers.
